@@ -1,0 +1,2 @@
+# Gamehub
+Moja platforma gier.
